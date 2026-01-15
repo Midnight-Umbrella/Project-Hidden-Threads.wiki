@@ -1,6 +1,7 @@
 # Attendees:
 - Alan
 - Jenny
+- Divine
 - Mashhood
 - Nate
 - Thomas
