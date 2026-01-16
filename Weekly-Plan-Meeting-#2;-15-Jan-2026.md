@@ -11,7 +11,7 @@
 
 # Meeting Notes
 - Briefly went over the rubric for milestone 2: Pitch on canvas
-- Before the next meeting, everyone should review the other team members’ game pitch ideas.
+- Before the next meeting, everyone should review the other team members’ game pitch ideas (on discord).
 - During the next meeting, the team will discuss the pitches and choose one direction to move forward with.
 - We agreed to think of unique game ideas beyond the standard “sitting at a computer screen” experience.
 
