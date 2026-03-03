@@ -11,7 +11,7 @@ Welcome to the Midnight Umbrella wiki!
 
 
 # Meeting Schedule
-Tuesdays 7:30 - 9 PM on Discord
+Tuesdays 4:00 -  PM in person at UCOMM 2-050
 
 # Communication 
 - Primary: Discord
