@@ -15,6 +15,7 @@
 - Design idea for Phone and Real World Relativity
 - Sound idea SFXs comes louder than background sound
 - Get the inventory system working
+- Daily Meeting is gonna be every night 9:30 pm via Discord 
 ---
 
 ## Decisions
