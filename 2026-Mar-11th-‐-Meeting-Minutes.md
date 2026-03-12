@@ -9,12 +9,12 @@
 ---
 
 ## Topics Discussed
-- Vertical Slice Reflection
+- Vertical Slice Reflection (10/10)
 - Inventory Merge Conflict Exists
 - Layout needs to be reconfigured
 - Design idea for Phone and Real World Relativity
 - Sound idea SFXs come louder than background sound ( Confirmed )
-- Get the inventory system working ( 
+- Get the inventory system working 
 - Daily Meeting time changed
 ---
 
