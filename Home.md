@@ -1,4 +1,8 @@
-Welcome to the Midnight Umbrella wiki!
+# Welcome to the Midnight Umbrella wiki!
+
+This wiki contains the planning, design, and development documentation for the **Midnight Umbrella-Hidden Threads Unity 2D Game** developed for CMPUT 250.
+
+The purpose of this wiki is to document the system design, project planning, and development progress throughout the project lifecycle.
 # Meet the Team!
 |  Name              | Primary Role               | Secondary Role
 |-------------------|---------------------|-------------------------------------------|
@@ -12,6 +16,8 @@ Welcome to the Midnight Umbrella wiki!
 
 # Meeting Schedule
 Tuesdays 4:00 -  PM in person at UCOMM 2-050
+# Weekly Standard Meetings
+## - **Everyday**: 9:30pm - 10:00pm (except Tuesday) via Google Meetings
 
 # Communication 
 - Primary: Discord
