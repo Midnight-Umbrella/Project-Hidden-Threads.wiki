@@ -3,7 +3,7 @@
 This wiki contains the planning, design, and development documentation for the **Midnight Umbrella-Hidden Threads Unity 2D Game** developed for CMPUT 250.
 
 The purpose of this wiki is to document the system design, project planning, and development progress throughout the project lifecycle.
-# Meet the Team!
+# Team Members
 |  Name              | Primary Role               | Secondary Role
 |-------------------|---------------------|-------------------------------------------|
 |  Alan Yu | Producer/Programmer|Tools, QA, Documentation        | 
