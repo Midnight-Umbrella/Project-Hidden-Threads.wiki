@@ -1,8 +1,8 @@
 ## Attendance
 - [x] Nate (Absent)
-- [ ] Jenny 
+- [x] Jenny 
 - [x] Alan 
-- [x] Mashhood
+- [ ] Mashhood (Absent)
 - [x] Thomas 
 - [ ] Divine (Absent)
 
