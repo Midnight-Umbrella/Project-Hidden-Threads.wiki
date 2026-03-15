@@ -1,5 +1,5 @@
 ## Attendance
-- [x] Nate (Absent)
+- [ ] Nate (Absent)
 - [x] Jenny 
 - [x] Alan 
 - [ ] Mashhood (Absent)
