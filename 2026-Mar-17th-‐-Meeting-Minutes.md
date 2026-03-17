@@ -19,7 +19,8 @@
 ---
 
 ## Technical Notes
-
+- GameScene name issue 
+- 
 
 ---
 ## DEADLINE
