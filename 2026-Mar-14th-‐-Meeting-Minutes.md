@@ -31,7 +31,7 @@
 ---
 
 ## Decisions
-- The next meeting will be held on Sunday at 9:30 PM.
+- The next meeting will be held on Thuesday.
 
 - Stage 2 will remain a closed environment.
 
