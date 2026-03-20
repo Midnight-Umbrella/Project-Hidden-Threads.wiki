@@ -45,3 +45,5 @@ https://docs.google.com/document/d/1GHZaMwNAPkHGBhvZCGNfmdQTT2JaRp1CHe0Tlwy4zag/
 - The sound slider update should ideally be completed by the end of Tuesday.
 
 - The Stage 1 sound effects are OVERDUE.
+
+## NEXT MEETING WILL BE ON SATURDAY. 
