@@ -12,11 +12,11 @@
 
 - Finalize the remaining TODO items.
 
-- Stage 2
+- Stage 2 draft scene is now available 
 
-- Implement the mini-game.
+- Implement the mini-game. ( In Progress )
 
-- Connect the phone feature to open the GPS and locate the clue: “Compass Game” (Mini Game 1).
+- Connect the phone feature to open the GPS and locate the clue: “Compass Game” (Mini Game 1). 
 
 - Renovate the Message App to make it functional and allow players to view message history.
 
@@ -41,11 +41,11 @@ Decisions
 
 - Nate will place the art assets into the placeholders in Stage 2.
 
-- Alan will add the transition animation between Stage 1 and Stage 2.
+- Alan will add the transition animation between Stage 1 and Stage 2. ( Finished ) 
 
-- Add a dialogue typing animation effect. (Optional, but it would look very cool.)
+- Add a dialogue typing animation effect. (Optional, but it would look very cool.) ( Finished by Alan)
 
-- Stage 3 Gameplay Direction
+- Stage 3 Gameplay Direction 
 
 - Since the setting is an abandoned warehouse, there will be no power and no light at the start.
 
@@ -62,10 +62,10 @@ Decisions
 
 ---
 ## DEADLINE
-- Start working on Stage 2 content as soon as possible.
+- Finalizing stage 2 by the end of Tuesday.
 
 - The sound slider update should ideally be completed by the end of Tuesday.
 
 - The Stage 1 sound effects are OVERDUE.
 
-## NEXT WORK SESSION WILL BE ON SATURDAY. 
+## NEXT MEETING WILL BE ON MONDAY AT 6 PM
